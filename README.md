@@ -13,7 +13,6 @@
 - [Licencia](#licencia)
 
 
-
 ## Caso 1. Google Maps: Immersive View for Routes
 
 ### Del mapa a la simulación del territorio
@@ -30,7 +29,7 @@ Desde la perspectiva de Manovich, la clave no reside en que distintos formatos a
 
 El itinerario funciona como una especie de guión audiovisual que el software interpreta. A diferencia de una película previamente montada, la secuencia depende de parámetros como el origen, el destino y el medio de transporte. Además, el control temporal permite explorar distintas condiciones sin modificar físicamente el escenario. Esta variabilidad pone de manifiesto el papel del ordenador como **metamedio**: una plataforma donde las técnicas de medios previamente diferenciados pueden combinarse y adquirir nuevas funciones ([Manovich. "El software toma el mando", 2013](#marco-teorico).
 
-![Google Maps Immersive View](./images/google-maps-immersive.jpg)
+![Google Maps Immersive View](./images/google-maps-immersive.png)
 *Figura 1. Visualización inmersiva de un recorrido en Google Maps.
 Fuente: Google (2023).*
 
@@ -39,8 +38,6 @@ Fuente: Google (2023).*
 Esta hibridación también invita a reflexionar sobre nuestra relación con el territorio. La aparente fidelidad visual puede hacernos confundir una reconstrucción algorítmica con la realidad. Sin embargo, los datos disponibles, las previsiones y las decisiones de diseño condicionan aquello que vemos y lo que queda fuera de campo. La cámara no es *neutral*, sino que orienta nuestra atención según criterios de utilidad definidos por la plataforma.
 
 En mi opinión, el interés cultural de este caso reside en que el software convierte la consulta cartográfica en una **experiencia anticipatoria**. Ya no utilizamos el mapa únicamente para conocer el espacio, sino también para **imaginar y planificar** cómo lo experimentaremos. La hibridación transforma, de este modo, tanto el medio como nuestra manera de relacionarnos con el mundo físico.
-
-### Recursos multimedia del caso 1
 
 ```mermaid
 flowchart TD
@@ -52,7 +49,7 @@ flowchart TD
     F --> G[Exploración anticipada del trayecto]
 ```
 
-*Figura 1. Esquema conceptual de la hibridación en Immersive View for Routes, basado en Filip (2023).*
+*Figura 2. Esquema conceptual de la hibridación en Immersive View for Routes, basado en Filip (2023).*
 
 ---
 
@@ -63,6 +60,11 @@ flowchart TD
 Cada mes de diciembre, Spotify propone a sus usuarios revisar qué música ha acompañado sus vidas durante el año. Este ritual, conocido como **Spotify Wrapped**, convierte el historial de escucha en un relato personalizado. El 3 de diciembre de 2025, la plataforma introdujo su conocida como **Wrapped Party**, una funcionalidad que transforma esa retrospectiva individual en una competición compartida ([Spotify, 2025a](#referencias-spotify)). Los participantes pueden descubrir quién ha escuchado más música, quién ha explorado artistas menos habituales o qué personas presentan mayor afinidad musical ([Spotify, 2025b](#referencias-spotify)). Lo interesante es que el centro de esta experiencia no son únicamente las canciones, sino los datos que generamos al escucharlas.
 
 Con las gafas de Manovich, podemos preguntarnos qué sucede cuando un servicio de distribución musical incorpora técnicas propias de **la visualización de datos, la narrativa digital y la gamificación**. No estamos simplemente ante una aplicación que reproduce música y muestra estadísticas. Estamos ante un sistema en el que esas estadísticas adquieren nuevas funciones al convertirse en elementos de una experiencia lúdica y social.
+
+![Spotify Wrapped Party](./images/spotify-wrapped-party.gif)
+
+*Figura 3. Interfaz del Wrapped Party de Spotify.
+Fuente: Spotify (2025).*
 
 ### Cuando los datos se convierten en reglas de juego
 
@@ -82,8 +84,6 @@ Esta experiencia puede reforzar los vínculos entre amigos y favorecer el descub
 
 En definitiva, Wrapped Party muestra cómo el software puede transformar una actividad cotidiana en un **nuevo género de entretenimiento social**. La música deja de ser exclusivamente el objeto de consumo y las huellas de ese consumo se convierten en el material de una narrativa que depende de algoritmos, interfaces y reglas de juego.
 
-### Recursos multimedia del caso 2
-
 ```mermaid
 flowchart TD
     A[Escucha musical] --> B[Historial de escucha]
@@ -94,7 +94,7 @@ flowchart TD
     F --> G[Experiencia social personalizada]
 ```
 
-*Figura 2. Esquema conceptual de la transformación de los datos de escucha en una experiencia híbrida, basado en Spotify.*
+*Figura 4. Esquema conceptual de la transformación de los datos de escucha en una experiencia híbrida, basado en Spotify.*
 
 ---
 
@@ -122,7 +122,6 @@ Para este ensayo se han hecho uso de herramientas de IA como ChatGPT para invest
 - Spotify. (2025a, 3 de diciembre). *2025 Wrapped is here with more layers, stories, and connection than ever before*. Spotify Newsroom. [https://newsroom.spotify.com/2025-12-03/2025-wrapped-user-experience/](https://newsroom.spotify.com/2025-12-03/2025-wrapped-user-experience/)
 - Spotify. (2025b, 3 de diciembre). *Start your Wrapped Party*. Spotify Newsroom. [https://newsroom.spotify.com/2025-12-03/wrapped-party-how-to/](https://newsroom.spotify.com/2025-12-03/wrapped-party-how-to/)
 - Spotify. (2026, 2 de diciembre). *Game on: Wrapped Party is back for 2026*. Spotify Newsroom. [https://newsroom.spotify.com/2026-12-02/2026-wrapped-party-how-to/](https://newsroom.spotify.com/2026-12-02/2026-wrapped-party-how-to/)
-- [Guía visual de Wrapped Party: interfaz, categorías y reconocimientos (Spotify, 2025)](https://newsroom.spotify.com/2025-12-03/wrapped-party-how-to/).
 
 ## Licencia
 
